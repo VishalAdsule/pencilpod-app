@@ -2,7 +2,7 @@ import React from "react";
 import { View, Text } from "react-native";
 import { useTheme } from "../../context/themeContext";
 import { createGlobalStyles } from "../../styles/globalStyles";
-import AppHeader from "../../components/appHeader";
+import AppHeader from "../../components/common/appHeader";
 
 export default function FeeScreen() {
   const { colors } = useTheme();

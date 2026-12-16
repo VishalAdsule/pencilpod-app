@@ -8,8 +8,8 @@ import {
 } from "react-native";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import { useTheme } from "../../context/themeContext";
-import AppHeader from "../../components/appHeader";
-import SimpleBarChart from "../../components/simpleBarChart";
+import AppHeader from "../../components/common/appHeader";
+import SimpleBarChart from "../../components/common/simpleBarChart";
 
 import {
   getHomeDashboard,

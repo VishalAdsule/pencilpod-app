@@ -2,7 +2,7 @@ import React from "react";
 import { View, Text, TouchableOpacity, StyleSheet } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import Ionicons from "@expo/vector-icons/Ionicons";
-import { useTheme } from "../context/themeContext";
+import { useTheme } from "../../context/themeContext";
 
 interface AppHeaderProps {
   title: string;

@@ -6,7 +6,8 @@ import {
 } from "@react-navigation/native";
 import { StatusBar } from "expo-status-bar";
 import { ThemeProvider, useTheme } from "./src/context/themeContext";
-import BottomTabNavigator from "./src/navigation/bottomTabNavigator";
+import { AuthProvider } from "./src/context/authContext";
+import RootNavigator from "./src/navigation/rootNavigator";
 
 function Root() {
   const { colors, isDark } = useTheme();
@@ -27,7 +28,7 @@ function Root() {
     <>
       <StatusBar style={isDark ? "light" : "dark"} />
       <NavigationContainer theme={navTheme}>
-        <BottomTabNavigator />
+        <RootNavigator />
       </NavigationContainer>
     </>
   );
@@ -36,7 +37,9 @@ function Root() {
 export default function App() {
   return (
     <ThemeProvider>
-      <Root />
+      <AuthProvider>
+        <Root />
+      </AuthProvider>
     </ThemeProvider>
   );
 }
