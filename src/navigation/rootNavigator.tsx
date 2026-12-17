@@ -1,13 +1,19 @@
+// Location: src/navigation/rootNavigator.tsx   (your file + the StudentDetails screen)
 import React, { useEffect, useState } from "react";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import * as SplashScreen from "expo-splash-screen";
 import { useAuth } from "../context/authContext";
 import LoginScreen from "../screens/auth/loginScreen";
 import BottomTabNavigator from "./bottomTabNavigator";
+import StudentDetailsScreen from "../screens/student/studentDetailsScreen";
 
 export type RootStackParamList = {
   Login: undefined;
   Main: undefined;
+  StudentDetails: { studentId: string | number };
+  // add later, when you build these screens:
+  // Attendance: undefined;
+  // NoticeBoard: undefined;
 };
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
@@ -50,7 +56,13 @@ export const RootNavigator = () => {
           }}
         />
       ) : (
-        <Stack.Screen name="Main" component={BottomTabNavigator} />
+        <>
+          <Stack.Screen name="Main" component={BottomTabNavigator} />
+          <Stack.Screen
+            name="StudentDetails"
+            component={StudentDetailsScreen}
+          />
+        </>
       )}
     </Stack.Navigator>
   );
