@@ -27,7 +27,7 @@ import { loginApi } from "../../api/endpoints/auth.api";
 // ---------------------------------------------------------------------------
 // IMAGE ASSETS - names must match the files in MyApp/assets/Images exactly
 // ---------------------------------------------------------------------------
-const bgAsset = require("../../../assets/Images/pencil_pod_Backgroud_image.png");
+const bgAsset = require("../../../assets/Images/pencil_pod_Background_image.png");
 const logoAsset = require("../../../assets/Images/pencil_pod_logo.png");
 const mascotAsset = require("../../../assets/Images/pencil_pod_pencil.png");
 const planeAsset = require("../../../assets/Images/pencil_pod_plane.png");
@@ -461,7 +461,7 @@ const makeStyles = (w: number, h: number, insetsTop: number) => {
       left: 0,
       right: 0,
       height: h * CARD_TOP,
-      paddingTop: Math.max(0, insetsTop - w * 0.055) + +LOGO_OFFSET_Y, // logo PNG has empty margin on top
+      paddingTop: Math.max(0, insetsTop - w * 0.055) + LOGO_OFFSET_Y, // logo PNG has empty margin on top
       alignItems: "center",
     },
     logo: fit(logoAsset, w * SIZE.logo),
